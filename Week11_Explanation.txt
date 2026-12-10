@@ -1,0 +1,17 @@
+
+Week 11: Interfaces and Abstract Classes
+
+For this assignment, I made a Searchable interface
+for my library project.
+
+The interface has a matches method that checks
+if a book title matches what someone searches for.
+
+I updated my Book class to use the interface.
+
+In Main.java, I tested it with two different titles.
+
+The program showed true when the title matched
+and false when it did not.
+
+This helped me understand how interfaces work in Java.

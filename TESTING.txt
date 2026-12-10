@@ -1,0 +1,25 @@
+Verification of the revised Library Management System
+Environment: OpenJDK 21, Linux with a virtual graphical display for Swing.
+
+Original uploaded source: compiled successfully.
+Revised source and tests: compiled with javac -Xlint:all without warnings.
+
+LibraryTest: 18 checks passed.
+- Add books and magazines and check totals.
+- Case-insensitive search, missing search.
+- Duplicate titles, missing title/author/ISBN, invalid year and issue.
+- Update item, verify changed value, reject duplicate update.
+- Save and reload, delete and count, missing delete.
+- Invalid saved record does not replace existing in-memory list.
+
+LibraryGUITest: 13 checks passed.
+- Empty view, invalid year, blank author.
+- Add book and magazine, live counts, view both items.
+- Search fills the form, update, missing search, delete and count.
+- Blank delete, clear button, close and reopen with saved changes.
+
+Console smoke test: added a book and magazine, searched, displayed,
+updated, deleted, exited, and verified saved data on restart.
+
+These results describe the supplied revision in the test environment.
+The student's Windows/Eclipse installation has not yet been tested.
